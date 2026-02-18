@@ -331,17 +331,17 @@ UptimeRobot (rota de ping para evitar sleep)
 
 Frontend:
 
-Brayan
+Brayan (Colaborador)
 
-Cecília
+Cecília (Colaborador)
 
 Backend:
 
-Eduardo (Autor)
+Eduardo (Colaborador)
 GitHub: https://github.com/Edu-devCodes
 
-Jackson
-GitHub: (adicionar)
+Jackson (Colaborador)
+GitHub: https://github.com/jacksongabrieldev-ops
 
 📌 Status
 
